@@ -3,3 +3,5 @@
 # Ignore Vim Swap files
 .swp
 .*.swp
+# for Mac OS X
+.DS_Store
