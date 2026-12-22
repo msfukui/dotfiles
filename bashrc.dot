@@ -504,3 +504,8 @@ if which git-wt &> /dev/null; then
     git wt "$(git wt | tail -n +2 | fzf --height=40% --reverse | awk '{print $(NF-1)}')"
   }
 fi
+
+# mise settings
+if [ -x "$HOME/.local/bin/mise" ]; then
+  eval "$(~/.local/bin/mise activate bash)"
+fi
